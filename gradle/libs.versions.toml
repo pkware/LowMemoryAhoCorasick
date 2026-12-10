@@ -1,7 +1,7 @@
 [versions]
 junitVersion = "5.14.4"
 detektVersion = "2.0.0-alpha.6"
-ktlintVersion = "14.2.0"
+ktlintVersion = "15.0.1"
 
 [libraries]
 junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junitVersion" }
